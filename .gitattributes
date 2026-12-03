@@ -1,0 +1,5 @@
+# Windows 脚本统一 CRLF；markdown 用 LF 方便 diff
+*.ps1 text eol=crlf
+*.vbs text eol=crlf
+*.cmd text eol=crlf
+*.md  text eol=lf

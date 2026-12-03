@@ -1,0 +1,12 @@
+# ---- 采集数据（个人用电记录，不入库） ----
+PowerMeter/data/
+*.csv
+
+# ---- 生成的报告与运行日志 ----
+用电报告.html
+*.log
+
+# ---- 系统文件 ----
+Thumbs.db
+desktop.ini
+.DS_Store
